@@ -15,10 +15,9 @@ a cached Box Office Mojo CSV. Refresh the cache with `make fetch-box-office`
 
 ## Live demo
 
-- **App:** Deploy from GitHub on [Streamlit Community Cloud](https://share.streamlit.io/deploy?repository=stephencox1026/docpulse&branch=main&mainModule=ui/cloud_app.py)  
+- **App:** [https://stephencox1026-docpulse-uicloud-app-gq8dha.streamlit.app/](https://stephencox1026-docpulse-uicloud-app-gq8dha.streamlit.app/)  
   - Repo: [`stephencox1026/docpulse`](https://github.com/stephencox1026/docpulse)  
-  - Main file: `ui/cloud_app.py`  
-  - After deploy, replace this line with the live `*.streamlit.app` URL (checklist: [docs/SHIP.md](docs/SHIP.md))
+  - Main file: `ui/cloud_app.py` (redeploy notes: [docs/SHIP.md](docs/SHIP.md))
 - **Demo video (Loom):** _Add link after recording_ — script in [docs/DEMO.md](docs/DEMO.md)
 
 ### Screenshots
