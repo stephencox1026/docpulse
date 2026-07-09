@@ -31,7 +31,7 @@ Repo: https://github.com/stephencox1026/docpulse
 5. Python version: 3.11+ (default is fine)
 6. Advanced → confirm `requirements.txt` and `packages.txt` are detected
 7. Deploy — first boot runs `make demo` equivalent (1–3 minutes)
-8. Copy the live URL into [README.md](../README.md) under **Live demo**
+8. Live URL (current): https://stephencox1026-docpulse-uicloud-app-gq8dha.streamlit.app/
 
 No secrets required for the offline demo.
 
