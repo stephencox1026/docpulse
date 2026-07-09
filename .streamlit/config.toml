@@ -1,0 +1,16 @@
+[theme]
+base = "light"
+primaryColor = "#0a5f66"
+backgroundColor = "#dfe8ec"
+secondaryBackgroundColor = "#eef3f5"
+# Do not set textColor here — DocPulse CSS owns ink for light/dark toggle.
+font = "sans serif"
+
+[server]
+headless = true
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"

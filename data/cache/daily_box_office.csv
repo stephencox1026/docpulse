@@ -1,0 +1,82 @@
+report_date,title,daily_gross,theater_count,distributor,rank,chart_type
+2024-06-21,Inside Out 2,42500000,4440,Walt Disney Studios,1,daily
+2024-06-21,The Watchers,7100000,3356,Warner Bros.,2,daily
+2024-06-21,Bad Boys: Ride or Die,6800000,3485,Sony Pictures,3,daily
+2024-06-21,The Garfield Movie,3200000,3412,Sony Pictures,4,daily
+2024-06-21,Kingdom of the Planet of the Apes,2100000,2890,20th Century,5,daily
+2024-06-22,Inside Out 2,38200000,4440,Walt Disney Studios,1,daily
+2024-06-22,The Watchers,5900000,3356,Warner Bros.,2,daily
+2024-06-22,Bad Boys: Ride or Die,5400000,3485,Sony Pictures,3,daily
+2024-06-22,The Garfield Movie,2800000,3412,Sony Pictures,4,daily
+2024-06-22,Kingdom of the Planet of the Apes,1800000,2750,20th Century,5,daily
+2024-06-23,Inside Out 2,22100000,4440,Walt Disney Studios,1,daily
+2024-06-23,Bad Boys: Ride or Die,4100000,3485,Sony Pictures,2,daily
+2024-06-23,The Watchers,3900000,3356,Warner Bros.,3,daily
+2024-06-23,The Garfield Movie,2100000,3400,Sony Pictures,4,daily
+2024-06-23,IF,1500000,3100,Paramount Pictures,5,daily
+2024-06-28,Inside Out 2,18500000,4440,Walt Disney Studios,1,daily
+2024-06-28,A Quiet Place: Day One,15200000,3647,Paramount Pictures,2,daily
+2024-06-28,Horizon: An American Saga,4100000,3334,Warner Bros.,3,daily
+2024-06-28,Bad Boys: Ride or Die,3200000,3200,Sony Pictures,4,daily
+2024-06-28,The Watchers,1800000,2800,Warner Bros.,5,daily
+2024-06-29,Inside Out 2,16200000,4440,Walt Disney Studios,1,daily
+2024-06-29,A Quiet Place: Day One,12800000,3647,Paramount Pictures,2,daily
+2024-06-29,Horizon: An American Saga,3500000,3334,Warner Bros.,3,daily
+2024-06-29,Bad Boys: Ride or Die,2800000,3100,Sony Pictures,4,daily
+2024-06-30,Inside Out 2,9800000,4440,Walt Disney Studios,1,daily
+2024-06-30,A Quiet Place: Day One,7200000,3647,Paramount Pictures,2,daily
+2024-06-30,Horizon: An American Saga,2100000,3200,Warner Bros.,3,daily
+2024-06-30,Bad Boys: Ride or Die,1900000,3000,Sony Pictures,4,daily
+2024-06-30,The Garfield Movie,1100000,2500,Sony Pictures,5,daily
+2024-07-05,Despicable Me 4,28000000,4032,Universal,1,daily
+2024-07-05,Inside Out 2,11200000,4100,Walt Disney Studios,2,daily
+2024-07-05,A Quiet Place: Day One,4500000,3400,Paramount Pictures,3,daily
+2024-07-05,Longlegs,4200000,2810,Neon,4,daily
+2024-07-05,Horizon: An American Saga,1200000,2800,Warner Bros.,5,daily
+2024-07-06,Despicable Me 4,24500000,4032,Universal,1,daily
+2024-07-06,Inside Out 2,9800000,4100,Walt Disney Studios,2,daily
+2024-07-06,Longlegs,3800000,2810,Neon,3,daily
+2024-07-06,A Quiet Place: Day One,3600000,3300,Paramount Pictures,4,daily
+2024-07-07,Despicable Me 4,14200000,4032,Universal,1,daily
+2024-07-07,Inside Out 2,6100000,4000,Walt Disney Studios,2,daily
+2024-07-07,Longlegs,2500000,2810,Neon,3,daily
+2024-07-07,A Quiet Place: Day One,2100000,3100,Paramount Pictures,4,daily
+2024-07-07,The Bikeriders,980000,2200,Focus Features,5,daily
+2024-07-12,Despicable Me 4,9800000,3900,Universal,1,daily
+2024-07-12,Twisters,8100000,4151,Universal,2,daily
+2024-07-12,Inside Out 2,5200000,3600,Walt Disney Studios,3,daily
+2024-07-12,Longlegs,2100000,2700,Neon,4,daily
+2024-07-12,A Quiet Place: Day One,1500000,2800,Paramount Pictures,5,daily
+2024-07-13,Twisters,15200000,4151,Universal,1,daily
+2024-07-13,Despicable Me 4,8900000,3900,Universal,2,daily
+2024-07-13,Inside Out 2,4800000,3500,Walt Disney Studios,3,daily
+2024-07-13,Longlegs,1900000,2650,Neon,4,daily
+2024-07-13,Fly Me to the Moon,1700000,3400,Columbia Pictures,5,daily
+2024-07-14,Twisters,9800000,4151,Universal,1,daily
+2024-07-14,Despicable Me 4,5200000,3800,Universal,2,daily
+2024-07-14,Inside Out 2,3100000,3400,Walt Disney Studios,3,daily
+2024-07-14,Longlegs,1400000,2500,Neon,4,daily
+2024-07-14,Fly Me to the Moon,1100000,3300,Columbia Pictures,5,daily
+2024-07-19,Twisters,7200000,4000,Universal,1,daily
+2024-07-19,Despicable Me 4,4100000,3500,Universal,2,daily
+2024-07-19,Inside Out 2,2800000,3000,Walt Disney Studios,3,daily
+2024-07-19,Longlegs,980000,2200,Neon,4,daily
+2024-07-20,Twisters,6500000,4000,Universal,1,daily
+2024-07-20,Despicable Me 4,3800000,3400,Universal,2,daily
+2024-07-20,Inside Out 2,2500000,2900,Walt Disney Studios,3,daily
+2024-07-20,Longlegs,850000,2100,Neon,4,daily
+2024-07-20,Fly Me to the Moon,620000,2500,Columbia Pictures,5,daily
+2024-07-21,Twisters,4200000,3900,Universal,1,daily
+2024-07-21,Despicable Me 4,2400000,3200,Universal,2,daily
+2024-07-21,Inside Out 2,1800000,2700,Walt Disney Studios,3,daily
+2024-07-21,Longlegs,610000,2000,Neon,4,daily
+2024-07-21,The Instigators,540000,2800,Apple Original Films,5,daily
+2024-06-21,Inside Out 2,154000000,4440,Walt Disney Studios,1,weekend
+2024-06-21,The Watchers,19300000,3356,Warner Bros.,2,weekend
+2024-06-21,Bad Boys: Ride or Die,18600000,3485,Sony Pictures,3,weekend
+2024-06-28,Inside Out 2,57000000,4440,Walt Disney Studios,1,weekend
+2024-06-28,A Quiet Place: Day One,52200000,3647,Paramount Pictures,2,weekend
+2024-07-05,Despicable Me 4,75000000,4032,Universal,1,weekend
+2024-07-05,Inside Out 2,32000000,4100,Walt Disney Studios,2,weekend
+2024-07-12,Twisters,54000000,4151,Universal,1,weekend
+2024-07-12,Despicable Me 4,28000000,3900,Universal,2,weekend

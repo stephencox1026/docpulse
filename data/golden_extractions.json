@@ -1,0 +1,812 @@
+[
+  {
+    "doc_id": "report-0000",
+    "doc_type": "report",
+    "fields": {
+      "movie_title": "Inside Out 2",
+      "report_date": "2024-06-21",
+      "daily_gross": "42500000",
+      "theater_count": "4440",
+      "distributor": "Walt Disney Studios",
+      "rank": "1"
+    }
+  },
+  {
+    "doc_id": "report-0001",
+    "doc_type": "report",
+    "fields": {
+      "movie_title": "Inside Out 2",
+      "report_date": "2024-06-21",
+      "daily_gross": "154000000",
+      "theater_count": "4440",
+      "distributor": "Walt Disney Studios",
+      "rank": "1"
+    }
+  },
+  {
+    "doc_id": "report-0002",
+    "doc_type": "report",
+    "fields": {
+      "movie_title": "The Watchers",
+      "report_date": "2024-06-21",
+      "daily_gross": "7100000",
+      "theater_count": "3356",
+      "distributor": "Warner Bros.",
+      "rank": "2"
+    }
+  },
+  {
+    "doc_id": "report-0003",
+    "doc_type": "report",
+    "fields": {
+      "movie_title": "The Watchers",
+      "report_date": "2024-06-21",
+      "daily_gross": "19300000",
+      "theater_count": "3356",
+      "distributor": "Warner Bros.",
+      "rank": "2"
+    }
+  },
+  {
+    "doc_id": "report-0004",
+    "doc_type": "report",
+    "fields": {
+      "movie_title": "Bad Boys: Ride or Die",
+      "report_date": "2024-06-21",
+      "daily_gross": "6800000",
+      "theater_count": "3485",
+      "distributor": "Sony Pictures",
+      "rank": "3"
+    }
+  },
+  {
+    "doc_id": "report-0005",
+    "doc_type": "report",
+    "fields": {
+      "movie_title": "Bad Boys: Ride or Die",
+      "report_date": "2024-06-21",
+      "daily_gross": "18600000",
+      "theater_count": "3485",
+      "distributor": "Sony Pictures",
+      "rank": "3"
+    }
+  },
+  {
+    "doc_id": "report-0006",
+    "doc_type": "report",
+    "fields": {
+      "movie_title": "The Garfield Movie",
+      "report_date": "2024-06-21",
+      "daily_gross": "13999299",
+      "theater_count": "3412",
+      "distributor": "Sony Pictures",
+      "rank": "4"
+    }
+  },
+  {
+    "doc_id": "report-0007",
+    "doc_type": "report",
+    "fields": {
+      "movie_title": "Kingdom of the Planet of the Apes",
+      "report_date": "2024-06-21",
+      "daily_gross": "2100000",
+      "theater_count": "2890",
+      "distributor": "20th Century",
+      "rank": "5"
+    }
+  },
+  {
+    "doc_id": "report-0008",
+    "doc_type": "report",
+    "fields": {
+      "movie_title": "Inside Out 2",
+      "report_date": "2024-06-22",
+      "daily_gross": "38200000",
+      "theater_count": "4440",
+      "distributor": "Walt Disney Studios",
+      "rank": "1"
+    }
+  },
+  {
+    "doc_id": "report-0009",
+    "doc_type": "report",
+    "fields": {
+      "movie_title": "The Watchers",
+      "report_date": "2024-06-22",
+      "daily_gross": "5900000",
+      "theater_count": "3356",
+      "distributor": "Warner Bros.",
+      "rank": "2"
+    }
+  },
+  {
+    "doc_id": "report-0010",
+    "doc_type": "report",
+    "fields": {
+      "movie_title": "Bad Boys: Ride or Die",
+      "report_date": "2024-06-22",
+      "daily_gross": "5400000",
+      "theater_count": "3485",
+      "distributor": "Sony Pictures",
+      "rank": "3"
+    }
+  },
+  {
+    "doc_id": "report-0011",
+    "doc_type": "report",
+    "fields": {
+      "movie_title": "The Garfield Movie",
+      "report_date": "2024-06-22",
+      "daily_gross": "2800000",
+      "theater_count": "3412",
+      "distributor": "Sony Pictures",
+      "rank": "4"
+    }
+  },
+  {
+    "doc_id": "report-0012",
+    "doc_type": "report",
+    "fields": {
+      "movie_title": "Kingdom of the Planet of the Apes",
+      "report_date": "2024-06-22",
+      "daily_gross": "1800000",
+      "theater_count": "2750",
+      "distributor": "20th Century",
+      "rank": "5"
+    }
+  },
+  {
+    "doc_id": "report-0013",
+    "doc_type": "report",
+    "fields": {
+      "movie_title": "Inside Out 2",
+      "report_date": "2024-06-23",
+      "daily_gross": "22100000",
+      "theater_count": "4440",
+      "distributor": "Walt Disney Studios",
+      "rank": "1"
+    }
+  },
+  {
+    "doc_id": "report-0014",
+    "doc_type": "report",
+    "fields": {
+      "movie_title": "Bad Boys: Ride or Die",
+      "report_date": "2024-06-23",
+      "daily_gross": "28844440",
+      "theater_count": "3485",
+      "distributor": "Sony Pictures",
+      "rank": "2"
+    }
+  },
+  {
+    "doc_id": "report-0015",
+    "doc_type": "report",
+    "fields": {
+      "movie_title": "The Watchers",
+      "report_date": "2024-06-23",
+      "daily_gross": "3900000",
+      "theater_count": "3356",
+      "distributor": "Warner Bros.",
+      "rank": "3"
+    }
+  },
+  {
+    "doc_id": "report-0016",
+    "doc_type": "report",
+    "fields": {
+      "movie_title": "The Garfield Movie",
+      "report_date": "2024-06-23",
+      "daily_gross": "2100000",
+      "theater_count": "170",
+      "distributor": "Sony Pictures",
+      "rank": "4"
+    }
+  },
+  {
+    "doc_id": "report-0017",
+    "doc_type": "report",
+    "fields": {
+      "movie_title": "IF",
+      "report_date": "2024-06-23",
+      "daily_gross": "33955703",
+      "theater_count": "3100",
+      "distributor": "Paramount Pictures",
+      "rank": "5"
+    }
+  },
+  {
+    "doc_id": "report-0018",
+    "doc_type": "report",
+    "fields": {
+      "movie_title": "Inside Out 2",
+      "report_date": "2024-06-28",
+      "daily_gross": "18500000",
+      "theater_count": "4440",
+      "distributor": "Walt Disney Studios",
+      "rank": "1"
+    }
+  },
+  {
+    "doc_id": "report-0019",
+    "doc_type": "report",
+    "fields": {
+      "movie_title": "Inside Out 2",
+      "report_date": "2024-06-28",
+      "daily_gross": "57000000",
+      "theater_count": "4440",
+      "distributor": "Walt Disney Studios",
+      "rank": "1"
+    }
+  },
+  {
+    "doc_id": "report-0020",
+    "doc_type": "report",
+    "fields": {
+      "movie_title": "A Quiet Place: Day One",
+      "report_date": "2024-06-28",
+      "daily_gross": "15200000",
+      "theater_count": "3647",
+      "distributor": "Paramount Pictures",
+      "rank": "2"
+    }
+  },
+  {
+    "doc_id": "report-0021",
+    "doc_type": "report",
+    "fields": {
+      "movie_title": "A Quiet Place: Day One",
+      "report_date": "2024-06-28",
+      "daily_gross": "52200000",
+      "theater_count": "3647",
+      "distributor": "Paramount Pictures",
+      "rank": "2"
+    }
+  },
+  {
+    "doc_id": "report-0022",
+    "doc_type": "report",
+    "fields": {
+      "movie_title": "Horizon: An American Saga",
+      "report_date": "2024-06-28",
+      "daily_gross": "36462753",
+      "theater_count": "3334",
+      "distributor": "Warner Bros.",
+      "rank": "3"
+    }
+  },
+  {
+    "doc_id": "report-0023",
+    "doc_type": "report",
+    "fields": {
+      "movie_title": "Bad Boys: Ride or Die",
+      "report_date": "2024-06-28",
+      "daily_gross": "3200000",
+      "theater_count": "3200",
+      "distributor": "Sony Pictures",
+      "rank": "4"
+    }
+  },
+  {
+    "doc_id": "report-0024",
+    "doc_type": "report",
+    "fields": {
+      "movie_title": "The Watchers",
+      "report_date": "2024-06-28",
+      "daily_gross": "1800000",
+      "theater_count": "2800",
+      "distributor": "Warner Bros.",
+      "rank": "5"
+    }
+  },
+  {
+    "doc_id": "report-0025",
+    "doc_type": "report",
+    "fields": {
+      "movie_title": "Inside Out 2",
+      "report_date": "2024-06-29",
+      "daily_gross": "110039432",
+      "theater_count": "4440",
+      "distributor": "Walt Disney Studios",
+      "rank": "1"
+    }
+  },
+  {
+    "doc_id": "report-0026",
+    "doc_type": "report",
+    "fields": {
+      "movie_title": "A Quiet Place: Day One",
+      "report_date": "2024-06-29",
+      "daily_gross": "12800000",
+      "theater_count": "3647",
+      "distributor": "Paramount Pictures",
+      "rank": "2"
+    }
+  },
+  {
+    "doc_id": "report-0027",
+    "doc_type": "report",
+    "fields": {
+      "movie_title": "Horizon: An American Saga",
+      "report_date": "2024-06-29",
+      "daily_gross": "3500000",
+      "theater_count": "3334",
+      "distributor": "Warner Bros.",
+      "rank": "3"
+    }
+  },
+  {
+    "doc_id": "report-0028",
+    "doc_type": "report",
+    "fields": {
+      "movie_title": "Bad Boys: Ride or Die",
+      "report_date": "2024-06-29",
+      "daily_gross": "2800000",
+      "theater_count": "3100",
+      "distributor": "Sony Pictures",
+      "rank": "4"
+    }
+  },
+  {
+    "doc_id": "report-0029",
+    "doc_type": "report",
+    "fields": {
+      "movie_title": "Inside Out 2",
+      "report_date": "2024-06-30",
+      "daily_gross": "9800000",
+      "theater_count": "4440",
+      "distributor": "Walt Disney Studios",
+      "rank": "1"
+    }
+  },
+  {
+    "doc_id": "report-0030",
+    "doc_type": "report",
+    "fields": {
+      "movie_title": "A Quiet Place: Day One",
+      "report_date": "2024-06-30",
+      "daily_gross": "7200000",
+      "theater_count": "3647",
+      "distributor": "Paramount Pictures",
+      "rank": "2"
+    }
+  },
+  {
+    "doc_id": "report-0031",
+    "doc_type": "report",
+    "fields": {
+      "movie_title": "Horizon: An American Saga",
+      "report_date": "2024-06-30",
+      "daily_gross": "2100000",
+      "theater_count": "3200",
+      "distributor": "Warner Bros.",
+      "rank": "3"
+    }
+  },
+  {
+    "doc_id": "report-0032",
+    "doc_type": "report",
+    "fields": {
+      "movie_title": "Bad Boys: Ride or Die",
+      "report_date": "2024-06-30",
+      "daily_gross": "1900000",
+      "theater_count": "3000",
+      "distributor": "Sony Pictures",
+      "rank": "4"
+    }
+  },
+  {
+    "doc_id": "report-0033",
+    "doc_type": "report",
+    "fields": {
+      "movie_title": "The Garfield Movie",
+      "report_date": "2024-06-30",
+      "daily_gross": "31372977",
+      "theater_count": "2500",
+      "distributor": "Sony Pictures",
+      "rank": "5"
+    }
+  },
+  {
+    "doc_id": "report-0034",
+    "doc_type": "report",
+    "fields": {
+      "movie_title": "Despicable Me 4",
+      "report_date": "2024-07-05",
+      "daily_gross": "28000000",
+      "theater_count": "4032",
+      "distributor": "Universal",
+      "rank": "1"
+    }
+  },
+  {
+    "doc_id": "report-0035",
+    "doc_type": "report",
+    "fields": {
+      "movie_title": "Despicable Me 4",
+      "report_date": "2024-07-05",
+      "daily_gross": "75000000",
+      "theater_count": "4032",
+      "distributor": "Universal",
+      "rank": "1"
+    }
+  },
+  {
+    "doc_id": "report-0036",
+    "doc_type": "report",
+    "fields": {
+      "movie_title": "Inside Out 2",
+      "report_date": "2024-07-05",
+      "daily_gross": "11200000",
+      "theater_count": "4100",
+      "distributor": "Walt Disney Studios",
+      "rank": "2"
+    }
+  },
+  {
+    "doc_id": "report-0037",
+    "doc_type": "report",
+    "fields": {
+      "movie_title": "Inside Out 2",
+      "report_date": "2024-07-05",
+      "daily_gross": "32000000",
+      "theater_count": "4100",
+      "distributor": "Walt Disney Studios",
+      "rank": "2"
+    }
+  },
+  {
+    "doc_id": "report-0038",
+    "doc_type": "report",
+    "fields": {
+      "movie_title": "A Quiet Place: Day One",
+      "report_date": "2024-07-05",
+      "daily_gross": "28102411",
+      "theater_count": "3400",
+      "distributor": "Paramount Pictures",
+      "rank": "3"
+    }
+  },
+  {
+    "doc_id": "report-0039",
+    "doc_type": "report",
+    "fields": {
+      "movie_title": "Longlegs",
+      "report_date": "2024-07-05",
+      "daily_gross": "4200000",
+      "theater_count": "2810",
+      "distributor": "Neon",
+      "rank": "4"
+    }
+  },
+  {
+    "doc_id": "receipt-0000",
+    "doc_type": "receipt",
+    "fields": {
+      "movie_title": "A Quiet Place: Day One",
+      "report_date": "2024-07-05",
+      "theater": "AMC Lincoln Square 13",
+      "total": "33.00",
+      "seats": "2"
+    }
+  },
+  {
+    "doc_id": "receipt-0001",
+    "doc_type": "receipt",
+    "fields": {
+      "movie_title": "The Watchers",
+      "report_date": "2024-06-22",
+      "theater": "Regal Union Square",
+      "total": "49.50",
+      "seats": "3"
+    }
+  },
+  {
+    "doc_id": "receipt-0002",
+    "doc_type": "receipt",
+    "fields": {
+      "movie_title": "Inside Out 2",
+      "report_date": "2024-07-12",
+      "theater": "Alamo Drafthouse Downtown",
+      "total": "66.00",
+      "seats": "4"
+    }
+  },
+  {
+    "doc_id": "receipt-0003",
+    "doc_type": "receipt",
+    "fields": {
+      "movie_title": "Twisters",
+      "report_date": "2024-07-13",
+      "theater": "Landmark Theatres Westwood",
+      "total": "33.00",
+      "seats": "2"
+    }
+  },
+  {
+    "doc_id": "receipt-0004",
+    "doc_type": "receipt",
+    "fields": {
+      "movie_title": "Inside Out 2",
+      "report_date": "2024-07-14",
+      "theater": "Cinemark Century City",
+      "total": "49.50",
+      "seats": "3"
+    }
+  },
+  {
+    "doc_id": "receipt-0005",
+    "doc_type": "receipt",
+    "fields": {
+      "movie_title": "Longlegs",
+      "report_date": "2024-07-14",
+      "theater": "AMC Lincoln Square 13",
+      "total": "66.00",
+      "seats": "4"
+    }
+  },
+  {
+    "doc_id": "receipt-0006",
+    "doc_type": "receipt",
+    "fields": {
+      "movie_title": "Despicable Me 4",
+      "report_date": "2024-07-19",
+      "theater": "Regal Union Square",
+      "total": "33.00",
+      "seats": "2"
+    }
+  },
+  {
+    "doc_id": "receipt-0007",
+    "doc_type": "receipt",
+    "fields": {
+      "movie_title": "Horizon: An American Saga",
+      "report_date": "2024-06-28",
+      "theater": "Alamo Drafthouse Downtown",
+      "total": "49.50",
+      "seats": "3"
+    }
+  },
+  {
+    "doc_id": "receipt-0008",
+    "doc_type": "receipt",
+    "fields": {
+      "movie_title": "The Watchers",
+      "report_date": "2024-06-21",
+      "theater": "Landmark Theatres Westwood",
+      "total": "66.00",
+      "seats": "4"
+    }
+  },
+  {
+    "doc_id": "receipt-0009",
+    "doc_type": "receipt",
+    "fields": {
+      "movie_title": "A Quiet Place: Day One",
+      "report_date": "2024-06-28",
+      "theater": "Cinemark Century City",
+      "total": "33.00",
+      "seats": "2"
+    }
+  },
+  {
+    "doc_id": "receipt-0010",
+    "doc_type": "receipt",
+    "fields": {
+      "movie_title": "Inside Out 2",
+      "report_date": "2024-07-05",
+      "theater": "AMC Lincoln Square 13",
+      "total": "49.50",
+      "seats": "3"
+    }
+  },
+  {
+    "doc_id": "receipt-0011",
+    "doc_type": "receipt",
+    "fields": {
+      "movie_title": "A Quiet Place: Day One",
+      "report_date": "2024-06-30",
+      "theater": "Regal Union Square",
+      "total": "66.00",
+      "seats": "4"
+    }
+  },
+  {
+    "doc_id": "receipt-0012",
+    "doc_type": "receipt",
+    "fields": {
+      "movie_title": "Despicable Me 4",
+      "report_date": "2024-07-21",
+      "theater": "Alamo Drafthouse Downtown",
+      "total": "33.00",
+      "seats": "2"
+    }
+  },
+  {
+    "doc_id": "receipt-0013",
+    "doc_type": "receipt",
+    "fields": {
+      "movie_title": "Inside Out 2",
+      "report_date": "2024-06-30",
+      "theater": "Landmark Theatres Westwood",
+      "total": "49.50",
+      "seats": "3"
+    }
+  },
+  {
+    "doc_id": "receipt-0014",
+    "doc_type": "receipt",
+    "fields": {
+      "movie_title": "Twisters",
+      "report_date": "2024-07-19",
+      "theater": "Cinemark Century City",
+      "total": "66.00",
+      "seats": "4"
+    }
+  },
+  {
+    "doc_id": "receipt-0015",
+    "doc_type": "receipt",
+    "fields": {
+      "movie_title": "Despicable Me 4",
+      "report_date": "2024-07-06",
+      "theater": "AMC Lincoln Square 13",
+      "total": "33.00",
+      "seats": "2"
+    }
+  },
+  {
+    "doc_id": "receipt-0016",
+    "doc_type": "receipt",
+    "fields": {
+      "movie_title": "A Quiet Place: Day One",
+      "report_date": "2024-06-29",
+      "theater": "Regal Union Square",
+      "total": "49.50",
+      "seats": "3"
+    }
+  },
+  {
+    "doc_id": "receipt-0017",
+    "doc_type": "receipt",
+    "fields": {
+      "movie_title": "The Bikeriders",
+      "report_date": "2024-07-07",
+      "theater": "Alamo Drafthouse Downtown",
+      "total": "66.00",
+      "seats": "4"
+    }
+  },
+  {
+    "doc_id": "receipt-0018",
+    "doc_type": "receipt",
+    "fields": {
+      "movie_title": "Despicable Me 4",
+      "report_date": "2024-07-20",
+      "theater": "Landmark Theatres Westwood",
+      "total": "33.00",
+      "seats": "2"
+    }
+  },
+  {
+    "doc_id": "receipt-0019",
+    "doc_type": "receipt",
+    "fields": {
+      "movie_title": "The Garfield Movie",
+      "report_date": "2024-06-23",
+      "theater": "Cinemark Century City",
+      "total": "49.50",
+      "seats": "3"
+    }
+  },
+  {
+    "doc_id": "receipt-0020",
+    "doc_type": "receipt",
+    "fields": {
+      "movie_title": "Bad Boys: Ride or Die",
+      "report_date": "2024-06-29",
+      "theater": "AMC Lincoln Square 13",
+      "total": "66.00",
+      "seats": "4"
+    }
+  },
+  {
+    "doc_id": "receipt-0021",
+    "doc_type": "receipt",
+    "fields": {
+      "movie_title": "The Garfield Movie",
+      "report_date": "2024-06-22",
+      "theater": "Regal Union Square",
+      "total": "33.00",
+      "seats": "2"
+    }
+  },
+  {
+    "doc_id": "receipt-0022",
+    "doc_type": "receipt",
+    "fields": {
+      "movie_title": "Longlegs",
+      "report_date": "2024-07-05",
+      "theater": "Alamo Drafthouse Downtown",
+      "total": "49.50",
+      "seats": "3"
+    }
+  },
+  {
+    "doc_id": "receipt-0023",
+    "doc_type": "receipt",
+    "fields": {
+      "movie_title": "Twisters",
+      "report_date": "2024-07-12",
+      "theater": "Landmark Theatres Westwood",
+      "total": "66.00",
+      "seats": "4"
+    }
+  },
+  {
+    "doc_id": "receipt-0024",
+    "doc_type": "receipt",
+    "fields": {
+      "movie_title": "A Quiet Place: Day One",
+      "report_date": "2024-06-28",
+      "theater": "Cinemark Century City",
+      "total": "33.00",
+      "seats": "2"
+    }
+  },
+  {
+    "doc_id": "receipt-0025",
+    "doc_type": "receipt",
+    "fields": {
+      "movie_title": "Inside Out 2",
+      "report_date": "2024-06-28",
+      "theater": "AMC Lincoln Square 13",
+      "total": "49.50",
+      "seats": "3"
+    }
+  },
+  {
+    "doc_id": "receipt-0026",
+    "doc_type": "receipt",
+    "fields": {
+      "movie_title": "Longlegs",
+      "report_date": "2024-07-19",
+      "theater": "Regal Union Square",
+      "total": "66.00",
+      "seats": "4"
+    }
+  },
+  {
+    "doc_id": "receipt-0027",
+    "doc_type": "receipt",
+    "fields": {
+      "movie_title": "Inside Out 2",
+      "report_date": "2024-07-06",
+      "theater": "Alamo Drafthouse Downtown",
+      "total": "33.00",
+      "seats": "2"
+    }
+  },
+  {
+    "doc_id": "receipt-0028",
+    "doc_type": "receipt",
+    "fields": {
+      "movie_title": "Inside Out 2",
+      "report_date": "2024-06-28",
+      "theater": "Landmark Theatres Westwood",
+      "total": "49.50",
+      "seats": "3"
+    }
+  },
+  {
+    "doc_id": "receipt-0029",
+    "doc_type": "receipt",
+    "fields": {
+      "movie_title": "Fly Me to the Moon",
+      "report_date": "2024-07-20",
+      "theater": "Cinemark Century City",
+      "total": "66.00",
+      "seats": "4"
+    }
+  }
+]

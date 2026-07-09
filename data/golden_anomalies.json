@@ -1,0 +1,82 @@
+[
+  {
+    "id": 409,
+    "title": "The Garfield Movie",
+    "report_date": "2024-06-21 00:00:00",
+    "daily_gross": 13999299.070228383,
+    "theater_count": 3412,
+    "per_theater_avg": 4102.95986817948
+  },
+  {
+    "id": 417,
+    "title": "Bad Boys: Ride or Die",
+    "report_date": "2024-06-23 00:00:00",
+    "daily_gross": 28844440.820928182,
+    "theater_count": 3485,
+    "per_theater_avg": 8276.740551198905
+  },
+  {
+    "id": 419,
+    "title": "The Garfield Movie",
+    "report_date": "2024-06-23 00:00:00",
+    "daily_gross": 2100000.0,
+    "theater_count": 170,
+    "per_theater_avg": 12352.941176470587
+  },
+  {
+    "id": 420,
+    "title": "IF",
+    "report_date": "2024-06-23 00:00:00",
+    "daily_gross": 33955703.48717037,
+    "theater_count": 3100,
+    "per_theater_avg": 10953.452737796893
+  },
+  {
+    "id": 423,
+    "title": "Horizon: An American Saga",
+    "report_date": "2024-06-28 00:00:00",
+    "daily_gross": 36462753.58160319,
+    "theater_count": 3334,
+    "per_theater_avg": 10936.63874673161
+  },
+  {
+    "id": 426,
+    "title": "Inside Out 2",
+    "report_date": "2024-06-29 00:00:00",
+    "daily_gross": 110039432.7952371,
+    "theater_count": 4440,
+    "per_theater_avg": 24783.65603496331
+  },
+  {
+    "id": 434,
+    "title": "The Garfield Movie",
+    "report_date": "2024-06-30 00:00:00",
+    "daily_gross": 31372977.66114166,
+    "theater_count": 2500,
+    "per_theater_avg": 12549.191064456663
+  },
+  {
+    "id": 437,
+    "title": "A Quiet Place: Day One",
+    "report_date": "2024-07-05 00:00:00",
+    "daily_gross": 28102411.132895034,
+    "theater_count": 3400,
+    "per_theater_avg": 8265.415039086774
+  },
+  {
+    "id": 441,
+    "title": "Inside Out 2",
+    "report_date": "2024-07-06 00:00:00",
+    "daily_gross": 59009927.293651804,
+    "theater_count": 4100,
+    "per_theater_avg": 14392.66519357361
+  },
+  {
+    "id": 475,
+    "title": "Inside Out 2",
+    "report_date": "2024-07-21 00:00:00",
+    "daily_gross": 26857804.385559525,
+    "theater_count": 2700,
+    "per_theater_avg": 9947.33495761464
+  }
+]
