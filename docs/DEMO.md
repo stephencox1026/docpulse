@@ -1,52 +1,33 @@
-# Demo Runbook — executive walkthrough (5 minutes)
+# Demo Runbook — DocPulse (3–4 min Loom / live screen)
 
-Rehearse once with a timer. Speak to a finance / ops lead, not an engineer.
+Speak to a finance / ops lead. Lead with **document intelligence + monitoring**, not “four agents.”
 
-## Setup (before the call)
+## Setup
 
 ```bash
-cd "/Users/stephencox/Desktop/Cursor Projects/Resume Booster/Project2"
-python3 -m venv .venv && make install && make demo
-make ui
+cd Project2   # or docpulse clone
+make demo && make ui   # http://localhost:8503
 ```
 
-Open **http://localhost:8503** (or the [live Streamlit Cloud demo](https://share.streamlit.io) once deployed). Sidebar should say **Ready for briefing**.
+Or open the [live Streamlit demo](https://stephencox1026-docpulse-uicloud-app-gq8dha.streamlit.app/).
 
-## The script
+## Loom outline
 
-1. **Frame (20s)**  
-   “DocPulse is a daily briefing tool for entertainment finance ops. It reads
-   box office reports, flags unusual sales patterns, and tells you what to do
-   next — in plain language.”
+| Time | Say / do |
+|------|----------|
+| 0:00–0:25 | **Frame:** “Recurring ops documents → structured fields → anomaly flags → plain-language briefing. Demo is box office; same idea for invoices or ops packets.” |
+| 0:25–1:00 | **Overview** — What Needs Attention |
+| 1:00–2:10 | **One revenue alert** — What we saw → why flagged → next step (peer language, not raw score) |
+| 2:10–2:50 | **Action plan** + optional HTML briefing |
+| 2:50–3:30 | **System Health** — extraction ~84%; holdout anomaly metrics are **demo holdout**, not an SLA |
+| 3:30–4:00 | Close: “Operated product: confidence, monitoring, briefing — not a one-off notebook.” |
 
-2. **Overview (45s)**  
-   - Skim **What Needs Attention** (Top Issues / Top Actions)  
-   - “This is what I’d open before standup.”
+## After recording
 
-3. **One revenue alert (90s)** — Revenue Alerts  
-   - Keep **Show Only Items That Need Review** on  
-   - Use **Select Row** under the table to open a flagged title  
-   - Walk **What We Saw → Why It Was Flagged → What It Might Mean → Recommended Next Step**  
-   - Call out peer language: “~N× day median,” not raw model scores  
-   - Show the sales chart + one-line takeaway
-
-4. **Action Plan + Day Overview (60s)**  
-   - Action Plan: prioritized steps with owner/when under the detail  
-   - Day Overview: severity chips on the day’s titles  
-   - Optional: **Create briefing file** → open `data/digests/….html`
-
-5. **Trust (30s)** — System Health  
-   - “Is the system trustworthy today?” in one sentence  
-   - Translate metrics: “When we flag something, we’re right X% of the time.”  
-   - Point at holdout precision / recall / F1 from `docs/METRICS.md`
-
-6. **Close (20s)**  
-   - Revenue Check tab if they ask how the four agents work  
-   - “Same pipeline can email the briefing when SMTP is configured; the HTML
-     file always exists for demos.”
+Paste Loom URL into [README.md](../README.md).
 
 ## Likely questions
 
-- *Why was this flagged?* Use the detail panel — peer ratio, title history, or dollar-at-risk. Never lead with “score 0.99.”  
-- *Do I need an LLM?* No — classical stats + gradient boosting, offline.  
-- *Will email arrive every morning?* Only with SMTP + a schedule; the HTML briefing is the reliable artifact.
+- *Why flagged?* Peer ratio / history / dollar-at-risk — not “score 0.99.”
+- *100% P/R?* “Injected holdout — I’d expect messier live precision; we monitor and calibrate.”
+- *Need an LLM?* Classical extraction + boosting runs offline for the core path.

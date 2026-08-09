@@ -1,15 +1,12 @@
 # DocPulse
 
-A production-style **document intelligence + anomaly detection** platform for
-**entertainment finance ops** — extract structured fields from box office reports
-and theater receipts, score unusual revenue patterns, and surface a plain-language
-daily briefing.
+**Document intelligence as an operated product.** DocPulse extracts structured fields from operational reports, scores unusual patterns, and surfaces a plain-language daily briefing — with **confidence, monitoring, and eval** so silent errors don’t reach the business.
 
-Built to be runnable in one command. **`make demo` is fully offline** — it reads
-a cached Box Office Mojo CSV. Refresh the cache with `make fetch-box-office`
-(network, opt-in).
+The demo corpus is **box office / entertainment finance**; transfer the same pipeline to invoices, receipts, clinical/ops packets, or any recurring document feed.
 
-> Portfolio Project 2 (MLOps / doc NLP / anomaly). Companion: InsightRAG (agentic RAG).
+Built to run in one command. **`make demo` is fully offline** (cached CSV). Refresh with `make fetch-box-office` (network, opt-in).
+
+> Portfolio #3 (doc AI + monitoring). Companions: [TourMind](https://github.com/stephencox1026/tourmind) (agent ops + HITL), [InsightRAG](https://github.com/stephencox1026/insightrag) (knowledge + SQL).
 
 ---
 
@@ -18,7 +15,7 @@ a cached Box Office Mojo CSV. Refresh the cache with `make fetch-box-office`
 - **App:** [https://stephencox1026-docpulse-uicloud-app-gq8dha.streamlit.app/](https://stephencox1026-docpulse-uicloud-app-gq8dha.streamlit.app/)  
   - Repo: [`stephencox1026/docpulse`](https://github.com/stephencox1026/docpulse)  
   - Main file: `ui/cloud_app.py` (redeploy notes: [docs/SHIP.md](docs/SHIP.md))
-- **Demo video (Loom):** _Add link after recording_ — script in [docs/DEMO.md](docs/DEMO.md)
+- **Demo video (Loom):** _Add link after recording_ — 3–4 min script in [docs/DEMO.md](docs/DEMO.md)
 
 ### Screenshots
 
@@ -37,16 +34,16 @@ a cached Box Office Mojo CSV. Refresh the cache with `make fetch-box-office`
 | Skill | Where |
 |-------|-------|
 | Document field extraction + confidence scores | `app/extraction.py` |
-| Anomaly detection (XGBoost) | `app/anomaly.py` |
+| Anomaly detection (XGBoost) + monitoring | `app/anomaly.py` |
 | Experiment tracking (MLflow) | `app/anomaly.py`, Docker MLflow |
-| Box Office Mojo ingest + CSV cache | `scripts/fetch_box_office.py` |
+| Ops ingest + CSV cache | `scripts/fetch_box_office.py` |
 | Operational warehouse (SQLite / Postgres) | `app/warehouse.py`, `app/db.py` |
-| Four ops agents + HTML digest | `app/agents/`, `app/digest.py` |
+| Briefing / digest generation | `app/digest.py`, `app/agents/` |
 | FastAPI microservice | `app.api` (`/extract`, `/score`, `/dashboard/*`) |
 | Streamlit exec briefing | `ui/streamlit_app.py` |
 | Golden-set evaluation | `scripts/evaluate.py`, `docs/METRICS.md` |
 
-Holdout anomaly metrics (after `make demo && make eval`): **precision / recall / F1 = 100%** — see [docs/METRICS.md](docs/METRICS.md).
+Extraction field accuracy (~**83.6%**) is the honest headline. Anomaly holdout scores look strong on a **small synthetic/injected set** — see [docs/METRICS.md](docs/METRICS.md) **Limitations** before quoting 100% P/R.
 
 ---
 
